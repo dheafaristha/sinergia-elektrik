@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sinergia Elektrik — MCB, Kontaktor & Timer</title>
+  <meta name="description" content="Katalog MCB Chint, Domae, IC, kontaktor dan timer. Pesan via Instagram atau Shopee.">
+  <link rel="icon" href="gambar/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- BAR INFORMASI -->
+  <div class="topbar">Konsultasi pemilihan MCB gratis · Chat via Instagram atau belanja di Shopee</div>
+
+  <!-- NAVIGASI -->
+  <header class="head">
+    <div class="wrap nav">
+      <a class="logo" href="#top"><img src="gambar/logo.webp" alt="Logo Sinergia Elektrik"><span>SINERGIA ELEKTRIK</span></a>
+      <nav class="links">
+        <a href="#katalog">Katalog</a><a href="#kalkulator">Kalkulator</a>
+        <a href="#keunggulan">Keunggulan</a><a href="#faq">FAQ</a>
+      </nav>
+      <div class="navbtn">
+        <a class="btn shopee sm" data-shopee href="#" target="_blank" rel="noopener">Shopee</a>
+        <a class="btn ink sm" data-ig href="#" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="label">Perlengkapan listrik · MCB · Kontaktor · Timer</span>
+          <h1>Listrik aman<br>dimulai dari <mark>MCB yang tepat.</mark></h1>
+          <p>Chint, Schneider Domae, seri IC, kontaktor dan timer. Stok ready, harga jelas, pesan lewat Instagram atau checkout di Shopee.</p>
+          <div class="cta">
+            <a class="btn green" href="#katalog">Lihat katalog →</a>
+            <a class="btn shopee" data-shopee href="#" target="_blank" rel="noopener">Belanja di Shopee</a>
+          </div>
+        </div>
+        <div class="frame">
+          <img src="gambar/domae-2p.webp" alt="MCB Schneider Domae 2P">
+          <span class="sticker">100%<br>ORIGINAL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PITA BERJALAN -->
+    <div class="marquee"><div class="track" id="track"></div></div>
+
+    <!-- KATALOG -->
+    <section id="katalog">
+      <div class="wrap">
+        <h2 class="title"><small>01 — Katalog</small>Pilih produk sesuai kebutuhan</h2>
+        <div class="shop">
+          <aside class="cats" id="cats"></aside>
+          <div>
+            <div class="bar">
+              <input id="q" type="search" placeholder="Cari produk, mis. Domae" aria-label="Cari produk">
+              <select id="so" aria-label="Urutkan">
+                <option value="d">Urutan awal</option>
+                <option value="a">Harga terendah</option>
+                <option value="b">Harga tertinggi</option>
+              </select>
+            </div>
+            <div class="grid" id="grid"></div>
+            <p class="note" id="em" hidden>Produk tidak ditemukan.</p>
+            <p class="note">Harga dapat berubah sewaktu-waktu. Konfirmasi harga terbaru dan stok via Instagram atau Shopee.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KALKULATOR -->
+    <section id="kalkulator" class="dark">
+      <div class="wrap calc">
+        <div>
+          <h2 class="title"><small>02 — Alat bantu</small>Kalkulator ampere MCB</h2>
+          <p class="muted">Masukkan total daya beban, kami hitungkan ukuran MCB yang disarankan (cadangan 25%).</p>
+          <div class="row">
+            <input id="w" type="number" min="1" value="2200" aria-label="Daya dalam Watt">
+            <select id="v" aria-label="Sistem listrik">
+              <option value="1">1 fasa 220V</option>
+              <option value="3">3 fasa 380V</option>
+            </select>
+          </div>
+          <div class="result">Arus beban: <b id="ia">–</b><br>Saran MCB: <b id="rc">–</b></div>
+          <p class="muted small">Hanya perkiraan. Pastikan kabel sesuai dan konsultasikan dengan teknisi listrik.</p>
+        </div>
+        <table>
+          <tr><th>Beban rumah</th><th>Saran MCB</th></tr>
+          <tr><td>Lampu / penerangan</td><td>6A – 10A</td></tr>
+          <tr><td>Stop kontak umum</td><td>10A – 16A</td></tr>
+          <tr><td>AC 1 PK – 2 PK</td><td>10A – 20A</td></tr>
+          <tr><td>Pompa air</td><td>10A – 16A</td></tr>
+          <tr><td>MCB utama rumah</td><td>20A – 63A</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section id="keunggulan">
+      <div class="wrap">
+        <h2 class="title"><small>03 — Keunggulan</small>Kenapa belanja di sini</h2>
+        <div class="why">
+          <article class="why-card"><span class="why-no">01</span><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Produk original</h3><p>Merek terpercaya: Chint, Schneider (Domae & iC60N), dan Theben.</p></article>
+          <article class="why-card"><span class="why-no">02</span><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></div><h3>Lengkap</h3><p>MCB 1P–3P, kontaktor dan timer dalam satu toko.</p></article>
+          <article class="why-card"><span class="why-no">03</span><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg></div><h3>Harga transparan</h3><p>Harga jelas, ada harga khusus untuk kontraktor.</p></article>
+          <article class="why-card"><span class="why-no">04</span><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><h3>Konsultasi gratis</h3><p>Bingung memilih ampere? Kami bantu hitung.</p></article>
+          <article class="why-card"><span class="why-no">05</span><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 9h4l4 3v4h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Kirim cepat</h3><p>Diproses cepat dan dikemas aman.</p></article>
+          <article class="why-card"><span class="why-no">06</span><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.5 11h10L20 7H6.5"/><circle cx="9" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></div><h3>Belanja fleksibel</h3><p>Via Instagram atau checkout di Shopee.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA PESAN -->
+    <section class="alt">
+      <div class="wrap">
+        <h2 class="title"><small>04 — Cara pesan</small>Tiga langkah mudah</h2>
+        <div class="steps">
+          <div><span>1</span><h3>Pilih produk</h3><p>Buka katalog, pilih varian ampere dan jumlah.</p></div>
+          <div><span>2</span><h3>Hubungi kami</h3><p>Tekan "Pesan via Instagram" (pesan otomatis tersalin) atau buka Shopee.</p></div>
+          <div><span>3</span><h3>Bayar & terima</h3><p>Konfirmasi stok dan ongkir, lalu pesanan dikirim.</p></div>
+        </div>
+        <table class="kind">
+          <tr><th>Jenis</th><th>Kegunaan</th></tr>
+          <tr><td>MCB 1P</td><td>Fasa tunggal, grup lampu dan stop kontak</td></tr>
+          <tr><td>MCB 2P</td><td>Memutus fasa dan netral sekaligus</td></tr>
+          <tr><td>MCB 3P</td><td>Instalasi 3 fasa, usaha dan industri</td></tr>
+          <tr><td>Kontaktor</td><td>Saklar daya untuk motor dan pompa</td></tr>
+          <tr><td>Timer</td><td>Menghidupkan beban otomatis sesuai jadwal</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <h2 class="title"><small>05 — FAQ</small>Pertanyaan umum</h2>
+        <div class="faq">
+          <details><summary>Apa bedanya MCB 1P, 2P, dan 3P?</summary><p>Angka menunjukkan jumlah kutub. 1P memutus satu jalur fasa, 2P memutus fasa dan netral, 3P untuk sistem 3 fasa.</p></details>
+          <details><summary>Apakah produk bergaransi?</summary><p>Ada, sesuai ketentuan produk. Hubungi kami untuk detail klaim.</p></details>
+          <details><summary>Apakah ada harga grosir?</summary><p>Ada, untuk kontraktor dan pembelian jumlah banyak. Chat kami lewat Instagram.</p></details>
+          <details><summary>Bisa belanja lewat Shopee?</summary><p>Bisa. Gunakan tombol Shopee untuk menuju toko kami.</p></details>
+          <details><summary>Bisa dikirim ke luar kota?</summary><p>Bisa, lewat ekspedisi dengan kemasan pelindung.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- AJAKAN -->
+    <section class="cta-end">
+      <div class="wrap">
+        <h2>Butuh MCB, kontaktor, atau timer?</h2>
+        <p>Cek stok, tanya rekomendasi, atau langsung belanja.</p>
+        <div class="cta">
+          <a class="btn shopee" data-shopee href="#" target="_blank" rel="noopener">Kunjungi Shopee</a>
+          <a class="btn white" data-ig href="#" target="_blank" rel="noopener">Chat Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span class="flogo"><img src="gambar/logo.webp" alt="Logo Sinergia Elektrik"><span>© 2026 Sinergia Elektrik</span></span>
+      <span><a data-shopee href="#" target="_blank" rel="noopener">Shopee</a> · <a data-ig href="#" target="_blank" rel="noopener">Instagram</a></span>
+    </div>
+  </footer>
+
+  <!-- PANEL DETAIL PRODUK (muncul dari kanan) -->
+  <div class="overlay" id="ov"></div>
+  <aside class="drawer" id="dr" aria-hidden="true">
+    <button class="close" id="cl" aria-label="Tutup">×</button>
+    <div class="dpic" id="dp"></div>
+    <div class="dbody" id="db"></div>
+  </aside>
+  <div class="toast" id="ts"></div>
+
+  <!-- JAVASCRIPT (urutan penting) -->
+  <script src="js/data.js"></script>
+  <script src="js/katalog.js"></script>
+  <script src="js/kalkulator.js"></script>
+</body>
+</html>
